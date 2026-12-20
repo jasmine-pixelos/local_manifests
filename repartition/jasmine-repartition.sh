@@ -2,7 +2,7 @@
 # Shrink vendor_a/vendor_b on the Xiaomi Mi A2 (jasmine_sprout) from 2 GiB to 4 MiB each
 # and give the freed ~4 GiB to userdata. See README.md next to this script first.
 #
-# Run on a Linux PC, with the phone booted into this ROM's recovery, adb enabled in the
+# Run from bash on a PC (Linux, macOS, or Git Bash on Windows), with the phone booted into this ROM's recovery, adb enabled in the
 # recovery menu (root shell). ERASES ALL DATA ON THE PHONE (userdata moves).
 #
 #   ./jasmine-repartition.sh                  dry run: checks and prints, changes nothing

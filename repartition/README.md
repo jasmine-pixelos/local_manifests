@@ -39,7 +39,8 @@ followed by userdata), and does nothing on a phone that is already repartitioned
 
 ## How to use
 
-You need: a Linux PC with `adb` and `fastboot`, an unlocked bootloader, and the files of one release
+You need: a PC with `adb` and `fastboot` ([Android platform-tools](https://developer.android.com/tools/releases/platform-tools)), a bash shell to run the script
+(Linux and macOS have one; on Windows use Git Bash), an unlocked bootloader, and the files of one release
 (`boot.img`, `super_empty.img`, the ROM zip). **Back up everything first. All data is erased.**
 
 1. Boot the recovery from the release: `fastboot flash boot boot.img`, then boot to recovery (Volume Up + Power).

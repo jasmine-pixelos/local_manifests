@@ -1,6 +1,6 @@
 # Repartition script for the Mi A2 (jasmine_sprout)
 
-**These PixelOS builds need this once, before the first install. It erases all data on the phone.**
+**A Mi A2 still on the stock partition layout needs this once before installing these PixelOS builds. It erases all data on the phone.**
 
 > **Disclaimer.** This script and the builds come with no warranty of any kind. You use them at
 > your own risk. The authors are not responsible for bricked devices, lost data, or anything else that

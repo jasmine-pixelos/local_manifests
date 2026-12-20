@@ -1,0 +1,3 @@
+sgdisk: arm64 build of gptfdisk from AOSP (platform/external/gptfdisk), GPL-2.0.
+Source: https://android.googlesource.com/platform/external/gptfdisk
+Built unmodified as part of this PixelOS tree (out/target/product/jasmine_sprout/system/bin/sgdisk).

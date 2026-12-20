@@ -1,9 +1,9 @@
 # Repartition script for the Mi A2 (jasmine_sprout)
 
-**Our PixelOS builds need this once, before the first install. It erases all data on the phone.**
+**These PixelOS builds need this once, before the first install. It erases all data on the phone.**
 
-> **Disclaimer.** This script and our builds come with no warranty of any kind. You use them at
-> your own risk. We are not responsible for bricked devices, lost data, or anything else that
+> **Disclaimer.** This script and the builds come with no warranty of any kind. You use them at
+> your own risk. The authors are not responsible for bricked devices, lost data, or anything else that
 > happens to your phone. Back up first and read every step before running anything.
 >
 > If something goes wrong, it's a skill issue.
@@ -11,7 +11,7 @@
 ## Why it exists
 
 The Mi A2 ships with two `vendor` partitions of 2 GiB each (`vendor_a`, `vendor_b`).
-Our ROM uses *retrofit dynamic partitions*: system, vendor, product and friends all live inside
+The ROM uses *retrofit dynamic partitions*: system, vendor, product and friends all live inside
 "super", which is made of the `system_a`/`system_b` partitions (3 GiB each). The old 2 GiB vendor
 partitions are then left unused, 4 GiB of the phone's storage doing nothing.
 
@@ -19,7 +19,7 @@ This script shrinks `vendor_a` and `vendor_b` to 4 MiB each (the build still nee
 device to exist) and gives the freed ~4 GiB to `userdata`. On the 32 GB model, user storage grows
 from about 17.7 GiB to 21.7 GiB.
 
-Our builds are made for that layout: super = `system_<slot>` (3 GiB) + `vendor_<slot>` (4 MiB).
+The builds are made for that layout: super = `system_<slot>` (3 GiB) + `vendor_<slot>` (4 MiB).
 A phone still on the stock layout needs this script before installing them.
 
 ## What it changes
@@ -42,7 +42,7 @@ followed by userdata), and does nothing on a phone that is already repartitioned
 You need: a Linux PC with `adb` and `fastboot`, an unlocked bootloader, and the files of one release
 (`boot.img`, `super_empty.img`, the ROM zip). **Back up everything first. All data is erased.**
 
-1. Boot our recovery: `fastboot flash boot boot.img`, then boot to recovery (Volume Up + Power).
+1. Boot the recovery from the release: `fastboot flash boot boot.img`, then boot to recovery (Volume Up + Power).
 2. In the recovery menu, enable adb (it then gives a root shell).
 3. Dry run, changes nothing, shows the old and new layout:
    ```
@@ -69,7 +69,7 @@ You need: a Linux PC with `adb` and `fastboot`, an unlocked bootloader, and the 
 - ROMs made for the stock layout won't install on the new layout until you roll back.
 - A full Xiaomi stock fastboot ROM (the one that flashes `gpt_both0.bin`) puts the stock layout back
   by itself, also wiping data.
-- Done once on our own phone on 2026-12-15 with the same commands. The script wraps those steps,
+- Done once on a test phone on 2026-12-15 with the same commands. The script wraps those steps,
   but has not itself been run on other phones yet. The 64 GB model should work (the script reads the
   sizes from your phone and refuses anything unexpected), but is untested.
 

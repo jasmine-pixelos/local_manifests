@@ -3,7 +3,7 @@
 Local manifest for building PixelOS `seventeen-qpr2` for the Mi A2.
 
 **First install needs a one-time repartition** (erases all data): see [repartition/](repartition/).
-No warranty: you flash at your own risk; we're not responsible for bricked devices or lost data.
+No warranty: you flash at your own risk; the authors are not responsible for bricked devices or lost data.
 
 ## Build
 
@@ -19,7 +19,7 @@ m pixelos
 
 ## Credits
 
-These repos are forks; every upstream commit keeps its original author. Our changes sit on top.
+These repos are forks; every upstream commit keeps its original author. The device changes sit on top.
 
 | Repo | Forked from | What came from there |
 |---|---|---|

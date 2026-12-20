@@ -2,6 +2,12 @@
 
 **Our PixelOS builds need this once, before the first install. It erases all data on the phone.**
 
+> **Disclaimer.** This script and our builds come with no warranty of any kind. You use them at
+> your own risk. We are not responsible for bricked devices, lost data, or anything else that
+> happens to your phone. Back up first and read every step before running anything.
+>
+> If something goes wrong, it's a skill issue.
+
 ## Why it exists
 
 The Mi A2 ships with two `vendor` partitions of 2 GiB each (`vendor_a`, `vendor_b`).

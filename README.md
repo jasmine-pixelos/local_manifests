@@ -24,6 +24,7 @@ These repos are forks; every upstream commit keeps its original author. Our chan
 | device/xiaomi/wayne-common | [lineageos-sdm660](https://github.com/lineageos-sdm660/android_device_xiaomi_wayne-common) | Shared Mi A2 / Mi 6X tree |
 | device/xiaomi/sdm660-common | [lineageos-sdm660](https://github.com/lineageos-sdm660/android_device_xiaomi_sdm660-common) | SDM660 platform tree |
 | vendor/xiaomi/* | [lineageos-sdm660](https://github.com/lineageos-sdm660) | Proprietary blobs (Xiaomi) |
+| Camera setup (wayne-common) | [LineageOS-wayne](https://github.com/LineageOS-wayne) | Source-built QCamera2 HAL setup, CAF mm-camera blob set (LA.UM.9.11) and jasmine camera configs |
 | kernel/xiaomi/sdm660 | [iamimmanuelraj](https://github.com/iamimmanuelraj/android_kernel_xiaomi_sdm660) | 4.19 kernel |
 | hardware/qcom-caf/sdm660/camera | [iamimmanuelraj](https://github.com/iamimmanuelraj/android_hardware_qcom-caf_sdm660_camera) | CAF QCamera2 HAL |
 | hardware/xiaomi | [LineageOS](https://github.com/LineageOS/android_hardware_xiaomi) | Xiaomi HALs |
@@ -32,4 +33,4 @@ These repos are forks; every upstream commit keeps its original author. Our chan
 | packages/apps/Settings, modules/Bluetooth, modules/Connectivity | [PixelOS-AOSP](https://github.com/PixelOS-AOSP) | PixelOS apps and modules |
 | Everything else | [PixelOS](https://github.com/PixelOS-AOSP), [LineageOS](https://github.com/LineageOS), [AOSP](https://source.android.com) | The ROM itself |
 
-Thanks to the LineageOS, PixelOS and lineageos-sdm660 maintainers and to Immanuel Raj for the kernel and camera work this builds on.
+Thanks to the LineageOS, PixelOS and lineageos-sdm660 maintainers LineageOS-wayne, and to Immanuel Raj for the kernel and camera work this builds on.

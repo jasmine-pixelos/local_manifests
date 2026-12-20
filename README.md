@@ -33,4 +33,4 @@ These repos are forks; every upstream commit keeps its original author. Our chan
 | packages/apps/Settings, modules/Bluetooth, modules/Connectivity | [PixelOS-AOSP](https://github.com/PixelOS-AOSP) | PixelOS apps and modules |
 | Everything else | [PixelOS](https://github.com/PixelOS-AOSP), [LineageOS](https://github.com/LineageOS), [AOSP](https://source.android.com) | The ROM itself |
 
-Thanks to the LineageOS, PixelOS and lineageos-sdm660 maintainers LineageOS-wayne, and to Immanuel Raj for the kernel and camera work this builds on.
+Thanks to the LineageOS, PixelOS, lineageos-sdm660 and LineageOS-wayne maintainers, and to Immanuel Raj for the kernel and camera work this builds on.

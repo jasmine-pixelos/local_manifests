@@ -2,7 +2,7 @@
 
 Local manifest for building PixelOS `seventeen-qpr2` for the Mi A2.
 
-**First install needs a one-time repartition** (erases all data): see [repartition/](repartition/).
+**First install may need a one-time repartition** (erases all data): see [repartition/](repartition/).
 No warranty: you flash at your own risk; the authors are not responsible for bricked devices or lost data.
 
 ## Build

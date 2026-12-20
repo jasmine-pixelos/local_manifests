@@ -1,6 +1,6 @@
 # Repartition script for the Mi A2 (jasmine_sprout)
 
-**A Mi A2 still on the stock partition layout needs this once before installing these PixelOS builds. It erases all data on the phone.**
+**These PixelOS builds may need this once, before the first install. It erases all data on the phone.**
 
 > **Disclaimer.** This script and the builds come with no warranty of any kind. You use them at
 > your own risk. The authors are not responsible for bricked devices, lost data, or anything else that
@@ -20,7 +20,7 @@ device to exist) and gives the freed ~4 GiB to `userdata`. On the 32 GB model, u
 from about 17.7 GiB to 21.7 GiB.
 
 The builds are made for that layout: super = `system_<slot>` (3 GiB) + `vendor_<slot>` (4 MiB).
-A phone still on the stock layout needs this script before installing them.
+A phone still on the stock layout may need this script before installing them (installing on the stock layout is untested).
 
 ## What it changes
 
